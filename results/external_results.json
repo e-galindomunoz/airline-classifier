@@ -1,0 +1,279 @@
+{
+    "classes": [
+        "american",
+        "delta",
+        "jetblue",
+        "southwest",
+        "united"
+    ],
+    "test_paths": [
+        "data/external_test/american/IMG_9521.jpeg",
+        "data/external_test/american/IMG_9524.jpeg",
+        "data/external_test/american/IMG_9531.jpeg",
+        "data/external_test/delta/IMG_1528.jpeg",
+        "data/external_test/delta/IMG_8249.jpeg",
+        "data/external_test/delta/IMG_8922.jpeg",
+        "data/external_test/delta/IMG_9157.jpeg",
+        "data/external_test/jetblue/IMG_1373.jpeg",
+        "data/external_test/jetblue/IMG_1374.jpeg",
+        "data/external_test/jetblue/IMG_4855.jpeg",
+        "data/external_test/southwest/IMG_1259.jpeg",
+        "data/external_test/southwest/IMG_1511.jpeg",
+        "data/external_test/southwest/IMG_2172.jpeg",
+        "data/external_test/southwest/IMG_2873.jpeg",
+        "data/external_test/southwest/IMG_8923.jpeg",
+        "data/external_test/united/IMG_0328.jpeg",
+        "data/external_test/united/IMG_0332.jpeg",
+        "data/external_test/united/IMG_1518.jpeg",
+        "data/external_test/united/IMG_1519.jpeg",
+        "data/external_test/united/IMG_1525.jpeg",
+        "data/external_test/united/IMG_8137.jpeg",
+        "data/external_test/united/IMG_8184.jpeg",
+        "data/external_test/united/IMG_8247.jpeg"
+    ],
+    "actual_labels": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+    ],
+    "baseline": {
+        "accuracy": 0.5652173913043478,
+        "predictions": [
+            4,
+            3,
+            3,
+            0,
+            1,
+            1,
+            0,
+            4,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4,
+            4,
+            3,
+            2,
+            4,
+            4,
+            4,
+            4
+        ],
+        "confusion_matrix": [
+            [
+                0,
+                0,
+                0,
+                2,
+                1
+            ],
+            [
+                2,
+                2,
+                0,
+                0,
+                0
+            ],
+            [
+                0,
+                0,
+                0,
+                1,
+                2
+            ],
+            [
+                0,
+                0,
+                0,
+                5,
+                0
+            ],
+            [
+                0,
+                0,
+                1,
+                1,
+                6
+            ]
+        ],
+        "classification_report": {
+            "american": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 3.0
+            },
+            "delta": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1-score": 0.6666666666666666,
+                "support": 4.0
+            },
+            "jetblue": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 3.0
+            },
+            "southwest": {
+                "precision": 0.5555555555555556,
+                "recall": 1.0,
+                "f1-score": 0.7142857142857143,
+                "support": 5.0
+            },
+            "united": {
+                "precision": 0.6666666666666666,
+                "recall": 0.75,
+                "f1-score": 0.7058823529411765,
+                "support": 8.0
+            },
+            "accuracy": 0.5652173913043478,
+            "macro avg": {
+                "precision": 0.4444444444444445,
+                "recall": 0.45,
+                "f1-score": 0.4173669467787115,
+                "support": 23.0
+            },
+            "weighted avg": {
+                "precision": 0.5265700483091788,
+                "recall": 0.5652173913043478,
+                "f1-score": 0.5167458287662892,
+                "support": 23.0
+            }
+        }
+    },
+    "finetuned": {
+        "accuracy": 0.43478260869565216,
+        "predictions": [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            3,
+            3,
+            3,
+            3,
+            3,
+            0,
+            4,
+            0,
+            2,
+            2,
+            4,
+            0,
+            4,
+            4
+        ],
+        "confusion_matrix": [
+            [
+                2,
+                0,
+                0,
+                0,
+                1
+            ],
+            [
+                4,
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                1,
+                0,
+                0,
+                1,
+                1
+            ],
+            [
+                1,
+                0,
+                0,
+                4,
+                0
+            ],
+            [
+                2,
+                0,
+                2,
+                0,
+                4
+            ]
+        ],
+        "classification_report": {
+            "american": {
+                "precision": 0.2,
+                "recall": 0.6666666666666666,
+                "f1-score": 0.3076923076923077,
+                "support": 3.0
+            },
+            "delta": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 4.0
+            },
+            "jetblue": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1-score": 0.0,
+                "support": 3.0
+            },
+            "southwest": {
+                "precision": 0.8,
+                "recall": 0.8,
+                "f1-score": 0.8,
+                "support": 5.0
+            },
+            "united": {
+                "precision": 0.6666666666666666,
+                "recall": 0.5,
+                "f1-score": 0.5714285714285714,
+                "support": 8.0
+            },
+            "accuracy": 0.43478260869565216,
+            "macro avg": {
+                "precision": 0.3333333333333333,
+                "recall": 0.39333333333333337,
+                "f1-score": 0.33582417582417584,
+                "support": 23.0
+            },
+            "weighted avg": {
+                "precision": 0.4318840579710145,
+                "recall": 0.43478260869565216,
+                "f1-score": 0.4128045867176302,
+                "support": 23.0
+            }
+        }
+    }
+}

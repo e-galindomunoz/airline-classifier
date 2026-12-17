@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Airline classifier project
+data/
+.DS_Store
+.gradio/results/experiment_notes.txt

@@ -1,0 +1,158 @@
+Baseline Errors----
+data/processed/test/american/Aircraft Deicing Syracuse.jpg
+Actual: american
+Predicted: united
+
+data/processed/test/american/American Airlines, Boeing 757-223 (WL), N609AA - LAX (18306125856).jpg
+Actual: american
+Predicted: southwest
+
+data/processed/test/american/American Eagle Airlines aircraft at Ronald Reagan Washington National Airport.jpg
+Actual: american
+Predicted: united
+
+data/processed/test/american/N757UW (31408036483).jpg
+Actual: american
+Predicted: southwest
+
+data/processed/test/american/N846NN American Airlines Boeing 737-823(WL).jpg
+Actual: american
+Predicted: southwest
+
+data/processed/test/delta/AirbusA320N309USFortLauderdale.png
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/Delta Air Lines (6089838287).jpg
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/Delta Air Lines Airbus A320-211 N315US - 3215 (cn 171) (5300926494) (2).jpg
+Actual: delta
+Predicted: united
+
+data/processed/test/delta/Delta Air Lines Airbus A320-211; N316US@LAX;10.10.2011 622rh (6482832695).jpg
+Actual: delta
+Predicted: united
+
+data/processed/test/delta/Delta Air Lines Airbus A320-211; N321US@LAS;09.10.2011 621ei (6300011591).jpg
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/Delta Air Lines Airbus A321neo N533DT and other aircraft at Seattle-Tacoma May 2026.jpg
+Actual: delta
+Predicted: united
+
+data/processed/test/delta/N321US (6616576835).jpg
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/N325US Delta Air Lines Airbus A320-211 s n 281 (42106389025).jpg
+Actual: delta
+Predicted: jetblue
+
+data/processed/test/jetblue/Airbus SFO runway 28R approach (6848883876).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/jetblue/JetBlue Airways, N566JB, Airbus A320-232 (19993334538).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/jetblue/JetBlue Landing 30 (3562088718).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/jetblue/N508JL JetBlue Airways 2000 Airbus A320-232 C-N 1257 "May The Force Be With Blue" (8534836862).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/jetblue/N510JB JetBlue Airways 2000 Airbus A320-232 C-N 1280 (7370357406).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/jetblue/N524JB jetBlue "Blue Belle" (7418214628).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/jetblue/N592JB JetBlue Airways Airbus A320-232 (cn 2259) "American Blue" (9842455584).jpg
+Actual: jetblue
+Predicted: united
+
+data/processed/test/southwest/Aircraft above Arlington National Cemetery 04.jpg
+Actual: southwest
+Predicted: american
+
+data/processed/test/southwest/Boeing 737-500 (Southwest Airlines) (2256550413).jpg
+Actual: southwest
+Predicted: delta
+
+data/processed/test/southwest/Southwest Boeing 737-8 MAX N8831L planform.jpg
+Actual: southwest
+Predicted: american
+
+data/processed/test/united/China United Airlines Boeing 737-800 Anshun Huangguoshu Waterfall aircraft.jpg
+Actual: united
+Predicted: american
+
+data/processed/test/united/China United Airlines Boeing 737-86N(WL) B-5547 (8744122310).jpg
+Actual: united
+Predicted: american
+
+data/processed/test/united/N78013@PEK (20191126161040).jpg
+Actual: united
+Predicted: jetblue
+
+data/processed/test/united/United Airlines Boeing 777-222-ER N223UA (26703402581).jpg
+Actual: united
+Predicted: american
+
+Finetuned Errors-----
+data/processed/test/american/American Airlines, Boeing 757-223 (WL), N609AA - LAX (18306125856).jpg
+Actual: american
+Predicted: united
+
+data/processed/test/delta/AirbusA320N309USFortLauderdale.png
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/Delta Air Lines (6089838287).jpg
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/Delta Air Lines Airbus A320-211; N316US@LAX;10.10.2011 622rh (6482832695).jpg
+Actual: delta
+Predicted: jetblue
+
+data/processed/test/delta/Delta Air Lines Airbus A320-211; N321US@LAS;09.10.2011 621ei (6300011591).jpg
+Actual: delta
+Predicted: american
+
+data/processed/test/delta/N321US (6616576835).jpg
+Actual: delta
+Predicted: american
+
+data/processed/test/southwest/Aircraft above Arlington National Cemetery 04.jpg
+Actual: southwest
+Predicted: american
+
+data/processed/test/southwest/Southwest Boeing 737-8 MAX N8831L planform.jpg
+Actual: southwest
+Predicted: american
+
+data/processed/test/united/China United Airlines Boeing 737-800 Anshun Huangguoshu Waterfall aircraft.jpg
+Actual: united
+Predicted: american
+
+data/processed/test/united/China United Airlines Boeing 737-86N(WL) B-5547 (8744122310).jpg
+Actual: united
+Predicted: american
+
+data/processed/test/united/N78013@PEK (20191126161040).jpg
+Actual: united
+Predicted: jetblue
+
+data/processed/test/united/United Airlines Boeing 777-222-ER N223UA (26703402581).jpg
+Actual: united
+Predicted: jetblue
+

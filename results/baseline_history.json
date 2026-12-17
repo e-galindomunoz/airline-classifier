@@ -1,0 +1,72 @@
+[
+    {
+        "epoch": 1,
+        "train_loss": 1.368074683240942,
+        "train_accuracy": 0.46756756756756757,
+        "val_loss": 1.0917645848315696,
+        "val_accuracy": 0.6304347826086957
+    },
+    {
+        "epoch": 2,
+        "train_loss": 0.9904182917362935,
+        "train_accuracy": 0.668918918918919,
+        "val_loss": 0.8473608701125436,
+        "val_accuracy": 0.7282608695652174
+    },
+    {
+        "epoch": 3,
+        "train_loss": 0.812112290794785,
+        "train_accuracy": 0.75,
+        "val_loss": 0.7487988368324612,
+        "val_accuracy": 0.75
+    },
+    {
+        "epoch": 4,
+        "train_loss": 0.72833300087903,
+        "train_accuracy": 0.772972972972973,
+        "val_loss": 0.7121022239975308,
+        "val_accuracy": 0.7391304347826086
+    },
+    {
+        "epoch": 5,
+        "train_loss": 0.6500833137615307,
+        "train_accuracy": 0.7945945945945946,
+        "val_loss": 0.6042992135752803,
+        "val_accuracy": 0.8260869565217391
+    },
+    {
+        "epoch": 6,
+        "train_loss": 0.6050032195207234,
+        "train_accuracy": 0.7959459459459459,
+        "val_loss": 0.5836740136146545,
+        "val_accuracy": 0.75
+    },
+    {
+        "epoch": 7,
+        "train_loss": 0.5519387597973282,
+        "train_accuracy": 0.8256756756756757,
+        "val_loss": 0.5476358429245327,
+        "val_accuracy": 0.8043478260869565
+    },
+    {
+        "epoch": 8,
+        "train_loss": 0.5474369790102984,
+        "train_accuracy": 0.8256756756756757,
+        "val_loss": 0.4959704331729723,
+        "val_accuracy": 0.8586956521739131
+    },
+    {
+        "epoch": 9,
+        "train_loss": 0.5275059993202622,
+        "train_accuracy": 0.8324324324324325,
+        "val_loss": 0.46790518968001654,
+        "val_accuracy": 0.8695652173913043
+    },
+    {
+        "epoch": 10,
+        "train_loss": 0.4916251791490091,
+        "train_accuracy": 0.831081081081081,
+        "val_loss": 0.4876125312369803,
+        "val_accuracy": 0.8369565217391305
+    }
+]
